@@ -1,7 +1,6 @@
-// PASTE your Firebase web config values below (Firebase console > Project settings > Your apps)
 export const cfg = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyCLrvzaMDKUoJdU4Qe3jWFNaQCAXnUc-r8",
+  authDomain: "mabisa-22de8.firebaseapp.com",
+  projectId: "mabisa-22de8",
+  appId: "1:111771422620:web:318a3f1d4e448b22f94259"
 };
